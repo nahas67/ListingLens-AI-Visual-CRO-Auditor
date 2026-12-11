@@ -1,0 +1,6 @@
+{
+  "name": "ListingLens — Multi-Model Visual CRO Auditor",
+  "description": "Audit e-commerce product listing images across Shopify, Amazon, and D2C with a 3-stage multi-model AI pipeline to uncover conversion killers and generate designer-ready rewrites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
